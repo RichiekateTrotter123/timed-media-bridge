@@ -1,0 +1,16 @@
+test_actual_frame_pts_and_delayed_audio (test_bridge.BridgeTests.test_actual_frame_pts_and_delayed_audio) ... ok
+test_audio_alignment_pulses (test_bridge.BridgeTests.test_audio_alignment_pulses) ... ok
+test_complete_batches_and_budget (test_bridge.BridgeTests.test_complete_batches_and_budget) ... ok
+test_corrupted_payload_detected (test_bridge.BridgeTests.test_corrupted_payload_detected) ... ok
+test_exact_contiguous_audio_and_partial_window (test_bridge.BridgeTests.test_exact_contiguous_audio_and_partial_window) ... ok
+test_frame_grid_and_payload (test_bridge.BridgeTests.test_frame_grid_and_payload) ... ok
+test_manifest_no_source_path (test_bridge.BridgeTests.test_manifest_no_source_path) ... ok
+test_mcp_stdio_integration (test_bridge.BridgeTests.test_mcp_stdio_integration) ... ok
+test_no_overwrite (test_bridge.BridgeTests.test_no_overwrite) ... ok
+test_path_traversal_rejected (test_bridge.BridgeTests.test_path_traversal_rejected) ... ok
+test_reject_out_of_range (test_bridge.BridgeTests.test_reject_out_of_range) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.689s
+
+OK

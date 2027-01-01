@@ -1,0 +1,26 @@
+[
+  {
+    "windows": 6,
+    "frames": 12,
+    "audio_samples": 576000,
+    "duration_seconds": 24.0,
+    "verified": true,
+    "input_bytes": 14385244,
+    "bundle_bytes": 1365589,
+    "ratio": 10.534,
+    "reduction_percent": 90.51,
+    "fixture": "Synthetic 1280x720 H.264 + AAC; no external audiovisual material"
+  },
+  {
+    "windows": 12,
+    "frames": 60,
+    "audio_samples": 2880000,
+    "duration_seconds": 120.0,
+    "verified": true,
+    "input_bytes": 71933647,
+    "bundle_bytes": 6819397,
+    "ratio": 10.548,
+    "reduction_percent": 90.52,
+    "fixture": "Synthetic 1280x720 H.264 + AAC; no external audiovisual material"
+  }
+]
